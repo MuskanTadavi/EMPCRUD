@@ -1,0 +1,6 @@
+@EMPCRUD_HostAddress = http://localhost:5016
+
+GET {{EMPCRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
